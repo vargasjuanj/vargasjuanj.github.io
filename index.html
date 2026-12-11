@@ -248,6 +248,37 @@
       line-height: 1.55;
     }
 
+    .project-preview {
+      display: block;
+      margin-bottom: 1.1rem;
+    }
+
+    .project-preview img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 2.42 / 1;
+      object-fit: cover;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      transition: border-color 0.2s ease;
+    }
+
+    .project-preview:hover img {
+      border-color: var(--border-accent);
+    }
+
+    .card-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+      margin-top: 1rem;
+    }
+
+    .card-actions .btn {
+      padding: 0.5rem 0.85rem;
+      font-size: 0.82rem;
+    }
+
     .card-highlights {
       list-style: none;
       margin-bottom: 1.2rem;
@@ -410,6 +441,38 @@
     <section>
       <h2 class="section-title">Proyectos de Arquitectura & Código</h2>
       <div class="grid">
+
+        <!-- Featured Project: QueryLand.IA -->
+        <div class="card">
+          <a class="project-preview" href="https://vargasjuanj.github.io/QueryLandIA/" target="_blank" rel="noopener noreferrer">
+            <img src="https://raw.githubusercontent.com/vargasjuanj/QueryLandIA/main/docs/screenshots/07-explain-tree-btree-highlighted.png" alt="Plan EXPLAIN y B+Tree físico de QueryLand.IA resaltados" loading="lazy">
+          </a>
+          <div>
+            <div class="card-header">
+              <a href="https://github.com/vargasjuanj/QueryLandIA" target="_blank" rel="noopener noreferrer" class="card-title">
+                QueryLand.IA
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+            </div>
+            <p class="card-desc">Laboratorio visual para optimizar consultas SQL en PostgreSQL 17: planes EXPLAIN, inspección física B+Tree y asistencia opcional con Ollama local.</p>
+            <ul class="card-highlights">
+              <li>Medición empírica antes/después: en una ejecución validada, las lecturas bajaron de 100 a 4 bloques (-96%).</li>
+              <li>Arquitectura Hexagonal con rigor proporcional SDD/ODD y Harness Engineering: constitución, skills, comandos, especificaciones y verificación automatizada.</li>
+              <li>Tres modos: demo PGlite/WebAssembly, monolito Java/Spring Boot + Angular y perfil Cloud-Sim con microservicios y telemetría SQS.</li>
+            </ul>
+            <div class="card-actions">
+              <a href="https://vargasjuanj.github.io/QueryLandIA/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Demo WebAssembly</a>
+              <a href="https://github.com/vargasjuanj/QueryLandIA" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Código y metodología</a>
+            </div>
+          </div>
+          <div class="tags">
+            <span class="tag">PostgreSQL 17</span>
+            <span class="tag">Java 21</span>
+            <span class="tag">Angular 21</span>
+            <span class="tag">SDD / ODD</span>
+            <span class="tag">Harness Engineering</span>
+          </div>
+        </div>
 
         <!-- Project 0: Factory Events Platform -->
         <div class="card">
